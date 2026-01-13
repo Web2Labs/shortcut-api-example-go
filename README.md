@@ -1,6 +1,6 @@
-# Shortcut API Go Example
+# Studio API Go Example
 
-Welcome to the Shortcut API Go example! This project demonstrates how to build a high-performance, type-safe integration with the Shortcut API using Go.
+Welcome to the Studio API Go example! This project demonstrates how to build a high-performance, type-safe integration with the Studio API using Go.
 
 ## 🚀 Features
 
@@ -11,9 +11,8 @@ Welcome to the Shortcut API Go example! This project demonstrates how to build a
 ## 📋 Prerequisites
 
 - **Go 1.21+** installed on your machine.
-- **API Key**: You need a Web2Labs Shortcut API key.
-  - Go to [Web2Labs Shortcut](https://web2labs.com/shortcut)
-  - Switch to **API Mode** in the dashboard.
+- **API Key**: You need a Web2Labs Studio API key.
+  - Go to `https://web2labs.com/docs-api`
   - Generate your API key.
 
 ## 🛠️ Installation
@@ -24,10 +23,10 @@ Welcome to the Shortcut API Go example! This project demonstrates how to build a
     Set it as an environment variable:
     ```bash
     # Linux/macOS
-    export SHORTCUT_API_KEY=sk_live_YOUR_KEY
+    export STUDIO_API_KEY=sk_live_YOUR_KEY
 
     # Windows (PowerShell)
-    $env:SHORTCUT_API_KEY="sk_live_YOUR_KEY"
+    $env:STUDIO_API_KEY="sk_live_YOUR_KEY"
     ```
 
 ## 🏃 Usage
@@ -40,7 +39,7 @@ go run main.go path/to/your/video.mp4
 
 ### What happens next?
 
-1.  **Upload**: The program uploads your video to the Shortcut secure worker cloud.
+1.  **Upload**: The program uploads your video to the Studio secure processing cloud.
 2.  **Processing**: You'll see a real-time status update in your terminal.
     ```
     Tracking progress for project proj_abc123...
@@ -52,7 +51,7 @@ go run main.go path/to/your/video.mp4
 
 To use this in your own Go project:
 
-1.  Copy the `Client` struct and methods from `main.go` to your project (e.g., `pkg/shortcut/client.go`).
+1.  Copy the `Client` struct and methods from `main.go` to your project (e.g., `pkg/studio/client.go`).
 2.  Import and use it:
 
 ```go
@@ -71,7 +70,10 @@ results, err := client.GetResults(project["projectId"].(string))
 
 ## 📚 API Documentation
 
-For complete API reference, including all available configuration options (like generating shorts, subtitles, or using premium cuts), visit our [Official API Docs](https://web2labs.com/docs/api).
+For complete API reference (including thumbnails), visit:
+- Scalar UI: `https://web2labs.com/api/v1/reference`
+- Swagger UI: `https://web2labs.com/api/v1/docs`
+- OpenAPI JSON: `https://web2labs.com/api/v1/openapi.json`
 
 ## 🤝 Contributing & Support
 
